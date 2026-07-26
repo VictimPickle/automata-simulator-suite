@@ -167,7 +167,6 @@ For an input string of length `n`:
 ## Author
 
 **Mobin Ghorbani**  
-Student ID: `610302175`  
 GitHub: `victimpickle`
 
 ## Academic Use
