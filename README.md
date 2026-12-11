@@ -9,7 +9,7 @@ This project provides two step-by-step automata simulators:
 - A **DFA simulator** with machine validation, automatic completion, state analysis, and input-string execution.
 - A **DPDA simulator** with stack operations, determinism validation, lambda transitions, and configurable acceptance conditions.
 
-The implementation is written in Python and organized in a Jupyter Notebook for easier execution, demonstration, and presentation.
+The simulator is available as an importable Python module and as the original Jupyter demonstration notebook. Importing the module does not run an interactive demo.
 
 ## Features
 
@@ -43,14 +43,15 @@ The implementation is written in Python and organized in a Jupyter Notebook for 
 
 ```text
 .
-├── Project.ipynb
-├── CT-HW3-MobinGhorbani610302175.pdf
+├── automata.py                 # Reusable DFA and DPDA functions
+├── DFA_DPDA_Simulators.ipynb   # Original interactive demonstrations
+├── tests/test_automata.py      # Regression tests
 └── README.md
 ```
 
-- `Project.ipynb`: Main implementation and demonstration of the DFA and DPDA simulators.
-- `CT-HW3-MobinGhorbani610302175.pdf`: Assignment report and analytical answers.
-- `README.md`: Project documentation.
+- `automata.py`: Importable core extracted from the notebook.
+- `DFA_DPDA_Simulators.ipynb`: Interactive demonstrations.
+- `tests/test_automata.py`: Standard-library tests for validation, execution, and language analysis.
 
 ## Requirements
 
@@ -75,7 +76,7 @@ python -m pip install notebook
 Open the project directory and run:
 
 ```bash
-jupyter notebook Project.ipynb
+jupyter notebook DFA_DPDA_Simulators.ipynb
 ```
 
 Then execute the notebook cells in order.
@@ -84,8 +85,18 @@ Then execute the notebook cells in order.
 
 1. Open Google Colab.
 2. Select **File > Upload notebook**.
-3. Upload `Project.ipynb`.
+3. Upload `DFA_DPDA_Simulators.ipynb`.
 4. Run the cells in order.
+
+### Run the tests
+
+From the repository root, run:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+The tests require only the Python standard library. The module retains the notebook's reporting helpers; a future UI can call its simulation functions without triggering notebook demos.
 
 ## DFA Demonstration
 
