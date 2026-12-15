@@ -4,6 +4,12 @@ A Python/Jupyter Notebook implementation of deterministic finite automata (**DFA
 
 ## Project Overview
 
+Run `python studio.py` from the project directory to open **Automata Studio**
+with Python and Tkinter. Choose binary parity (DFA) or matching counts (DPDA),
+edit the input word, and press Enter to inspect each transition. Clear the
+input to test the empty word. The DPDA trace includes the unread input and
+stack after each move, including transitions that consume no symbol.
+
 This project provides two step-by-step automata simulators:
 
 - A **DFA simulator** with machine validation, automatic completion, state analysis, and input-string execution.
